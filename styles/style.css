@@ -60,3 +60,10 @@
 .footer__logo {
   width: 74px;
 }
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-style: normal;
+}
