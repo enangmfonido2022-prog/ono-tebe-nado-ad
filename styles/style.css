@@ -1,1 +1,62 @@
-/* место для вашего кода */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.header__logo {
+  width: 74px;
+}
+
+.header__list,
+.footer__socials {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.hero {
+  padding: 120px 0;
+}
+
+.hero__title {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.hero__text {
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.lots__list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.lots__item {
+  flex: 1;
+}
+
+.lot-card__image {
+  display: block;
+}
+
+.lot-card__title {
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.footer__logo {
+  width: 74px;
+}
